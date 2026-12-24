@@ -10,7 +10,8 @@ please insert in command line.
 git clone https://github.com/RohamAbootorabian/example01.git
 ```
 
-```python
-import numpy as np
-a = np.array([1,2,3])
+```cpp
+int main(){
+    return 0;
+}
 ```
